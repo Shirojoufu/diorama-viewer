@@ -734,6 +734,10 @@ if (fromSlicer){
     });
   });
   window.opener.postMessage({ type:'diorama-viewer-ready' }, '*');  // says only "ready"; carries no data
+  // nothing came (e.g. one of the two pages was an older cached copy): say so instead of sitting blank
+  setTimeout(() => {
+    if (!done && !layers.length) $('loadMsg').textContent = 'Nothing arrived from Diorama Slicer. Reload the slicer (Ctrl+F5) and press Open in Diorama Viewer again, or drop the layer files here. Sample stack shows the example.';
+  }, 10000);
 }
 
 viewAngled(); setBg(); if (!fromSlicer) sample(true);
