@@ -1,12 +1,12 @@
 # Flaky test report
 
-**Runs analysed:** 8 (8 on main, 0 from pull requests) · **Tests tracked:** 131 · **Flaky:** 0 (🔴 0 critical, 🟠 0 high, 🟡 0 medium, ⚪ 0 low) · **Consistently failing:** 0 · **Fixed flakes:** 0
+**Runs analysed:** 9 (9 on main, 0 from pull requests) · **Tests tracked:** 131 · **Flaky:** 0 (🔴 0 critical, 🟠 0 high, 🟡 0 medium, ⚪ 0 low) · **Consistently failing:** 0 · **Fixed flakes:** 0
 
 ## This run
 
-main · commit `51229a7` · Accept layers handed off from Diorama Slicer
+main · commit `c154d42` · Say so when nothing arrives from Diorama Slicer, instead of staying blank
 
-All 9 tests passed.
+All 122 tests passed.
 
 ## Flaky tests
 
@@ -16,18 +16,18 @@ No flaky tests detected: no test has both passed and failed on the same code.
 
 ```mermaid
 xychart-beta
-    title "First-attempt pass rate (%), last 8 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8]
+    title "First-attempt pass rate (%), last 9 runs"
+    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9]
     y-axis "Pass rate" 0 --> 100
-    line [100.0, 55.56, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
+    line [100.0, 55.56, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
 ```
 
 ```mermaid
 xychart-beta
-    title "Flaky failures per run, last 8 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8]
+    title "Flaky failures per run, last 9 runs"
+    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9]
     y-axis "Flaky failures" 0 --> 1
-    bar [0, 0, 0, 0, 0, 0, 0, 0]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0]
 ```
 
 <details><summary>Run key</summary>
@@ -42,6 +42,7 @@ xychart-beta
 | 6 | `90e9544` | main (schedule) | 2026-12-03 |
 | 7 | `51229a7` | main | 2026-12-04 |
 | 8 | `51229a7` | main | 2026-12-04 |
+| 9 | `c154d42` | main | 2026-12-04 |
 
 </details>
 
