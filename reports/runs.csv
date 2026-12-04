@@ -8,3 +8,4 @@ index,sha,timestamp,event,ref,pr_number,merged_pr,run_id,run_attempt,environment
 6,51229a73fba3101f2f1a445acf14311fba898edb,2026-12-04T02:19:49Z,push,refs/heads/main,,,47250308145,1,unit,True,122,122,0,0,0,0,100.0,,
 7,51229a73fba3101f2f1a445acf14311fba898edb,2026-12-04T02:19:56Z,push,refs/heads/main,,,47250308145,1,browser,True,9,9,0,0,0,0,100.0,,
 8,c154d42269deb136dba632a8c2db1fcc479f69f2,2026-12-04T02:28:22Z,push,refs/heads/main,,,47251410830,1,unit,True,122,122,0,0,0,0,100.0,,
+9,c154d42269deb136dba632a8c2db1fcc479f69f2,2026-12-04T02:28:28Z,push,refs/heads/main,,,47251410830,1,browser,True,9,9,0,0,0,0,100.0,,
