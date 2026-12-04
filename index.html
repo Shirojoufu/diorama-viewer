@@ -455,7 +455,7 @@ function loadFiles(files){
   const all = [...files];
   const list = all.filter(f => f.type.startsWith('image/') || IMG_EXT.test(f.name)).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric:true }));
   const skipped = all.filter(f => !list.includes(f)).map(f => f.name);
-  Promise.all(list.map(f => (/\.tga$/i.test(f.name)
+  return Promise.all(list.map(f => (/\.tga$/i.test(f.name)
     ? f.arrayBuffer().then(buf => decodeTGA(new Uint8Array(buf)))
     : decodeImage(f)).then(img => ({ img, name:f.name }), () => ({ name:f.name }))))
     .then(out => {
@@ -705,7 +705,38 @@ $('snapSave').addEventListener('click', async () => {
 $('modal').addEventListener('click', e => { if (e.target.id === 'modal') $('modal').classList.remove('on'); });
 addEventListener('keydown', e => { if (e.key === 'Escape') $('modal').classList.remove('on'); });
 
-viewAngled(); setBg(); sample(true);
+/* ---------- layers sent from Diorama Slicer ----------
+   The slicer opens this page with ?from=diorama-slicer and posts its sheets once we say we're
+   ready. Accepted only from the window that opened us, only from shirojoufu.github.io or a
+   local dev server (any port), only PNG/WebP/JPEG images, at most 12 sheets, each at most
+   20 MB. Names are only ever shown as text. Then the sheets load exactly as if dropped in. */
+const fromSlicer = new URLSearchParams(location.search).get('from') === 'diorama-slicer' && window.opener;
+if (fromSlicer){
+  const MAX_SHEETS = 12, MAX_BYTES = 20e6, TYPES = ['image/png', 'image/webp', 'image/jpeg'];
+  const trusted = o => o === 'https://shirojoufu.github.io' || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o);
+  const clean = (t, max) => String(t ?? '').replace(/[\u0000-\u001f\u007f]/g, '').slice(0, max);
+  let done = false;
+  addEventListener('message', e => {
+    if (done || e.source !== window.opener || !trusted(e.origin) || e.data?.type !== 'diorama-layers') return;
+    const sent = Array.isArray(e.data.files) ? e.data.files : [];
+    const ok = sent.slice(0, MAX_SHEETS).filter(f => f && f.blob instanceof Blob && TYPES.includes(f.blob.type) && f.blob.size <= MAX_BYTES);
+    const refused = sent.length - ok.length;
+    if (!ok.length){ $('loadMsg').textContent = 'Diorama Slicer sent nothing this viewer can open.'; return; }
+    done = true;
+    // file names keep their 01-, 02- prefix, so the usual name sort stacks them back to front
+    const files = ok.map((f, i) => new File([f.blob], clean(f.name, 80) || `${String(i + 1).padStart(2, '0')}-sheet.png`, { type:f.blob.type }));
+    const title = clean(e.data.title, 80);
+    layers.forEach(l => l.tex.dispose()); layers = [];
+    loadFiles(files).then(() => {
+      const note = (title ? `From Diorama Slicer: "${title}". ` : 'From Diorama Slicer. ') + $('loadMsg').textContent +
+        (refused ? ` ${refused} sheet${refused > 1 ? 's' : ''} left out (more than ${MAX_SHEETS}, too big, or not an image).` : '');
+      $('loadMsg').textContent = note;   // plain text only
+    });
+  });
+  window.opener.postMessage({ type:'diorama-viewer-ready' }, '*');  // says only "ready"; carries no data
+}
+
+viewAngled(); setBg(); if (!fromSlicer) sample(true);
 (function loop(){ requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
 }
 </script>
