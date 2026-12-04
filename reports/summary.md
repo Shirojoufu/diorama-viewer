@@ -1,12 +1,12 @@
 # Flaky test report
 
-**Runs analysed:** 4 (4 on main, 0 from pull requests) · **Tests tracked:** 131 · **Flaky:** 0 (🔴 0 critical, 🟠 0 high, 🟡 0 medium, ⚪ 0 low) · **Consistently failing:** 0 · **Fixed flakes:** 0
+**Runs analysed:** 7 (7 on main, 0 from pull requests) · **Tests tracked:** 131 · **Flaky:** 0 (🔴 0 critical, 🟠 0 high, 🟡 0 medium, ⚪ 0 low) · **Consistently failing:** 0 · **Fixed flakes:** 0
 
 ## This run
 
-main · commit `90e9544` · Give the browser tests a smaller viewport and longer timeouts on CI
+main · commit `51229a7` · Accept layers handed off from Diorama Slicer
 
-All 9 tests passed.
+All 122 tests passed.
 
 ## Flaky tests
 
@@ -16,18 +16,18 @@ No flaky tests detected: no test has both passed and failed on the same code.
 
 ```mermaid
 xychart-beta
-    title "First-attempt pass rate (%), last 4 runs"
-    x-axis "Run" [1, 2, 3, 4]
+    title "First-attempt pass rate (%), last 7 runs"
+    x-axis "Run" [1, 2, 3, 4, 5, 6, 7]
     y-axis "Pass rate" 0 --> 100
-    line [100.0, 55.56, 100.0, 100.0]
+    line [100.0, 55.56, 100.0, 100.0, 100.0, 100.0, 100.0]
 ```
 
 ```mermaid
 xychart-beta
-    title "Flaky failures per run, last 4 runs"
-    x-axis "Run" [1, 2, 3, 4]
+    title "Flaky failures per run, last 7 runs"
+    x-axis "Run" [1, 2, 3, 4, 5, 6, 7]
     y-axis "Flaky failures" 0 --> 1
-    bar [0, 0, 0, 0]
+    bar [0, 0, 0, 0, 0, 0, 0]
 ```
 
 <details><summary>Run key</summary>
@@ -38,6 +38,9 @@ xychart-beta
 | 2 | `ca5a8af` | main | 2026-11-24 |
 | 3 | `90e9544` | main | 2026-11-24 |
 | 4 | `90e9544` | main | 2026-11-24 |
+| 5 | `90e9544` | main (schedule) | 2026-11-25 |
+| 6 | `90e9544` | main (schedule) | 2026-12-03 |
+| 7 | `51229a7` | main | 2026-12-04 |
 
 </details>
 

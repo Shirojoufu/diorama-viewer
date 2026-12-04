@@ -265,3 +265,215 @@ run_index,timestamp,sha,event,pr_number,test,attempt,outcome,fingerprint
 3,2026-11-24T19:00:06Z,90e9544b81067689c5d14defddf05ce90a717225,push,,smoke.spec.mjs.reports files it cannot open and keeps the rest,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
 3,2026-11-24T19:00:06Z,90e9544b81067689c5d14defddf05ce90a717225,push,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
 3,2026-11-24T19:00:06Z,90e9544b81067689c5d14defddf05ce90a717225,push,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+4,2026-11-25T15:19:33Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.""Sample stack"" restores the whale after the layers are changed",4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.adds a layer from each supported image format,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.downloads the STL zip as a normal browser download,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.each sample WebP decodes at 750 × 1000, with alpha on every layer but the sky",4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors",4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,"smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors",4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.reports files it cannot open and keeps the rest,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › saves the STL zip through it instead of a browser download,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,0,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,1,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,2,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,3,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+5,2026-12-03T04:37:31Z,90e9544b81067689c5d14defddf05ce90a717225,schedule,,smoke.spec.mjs.with Claude's downloads API › says so when the person declines the save,4,passed,tree:006078a36fd69481b39e0125da70d91e4d1b2ec0
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: default, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: default, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: default, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: gap thinner than sheet, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: gap thinner than sheet, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: gap thinner than sheet, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: largest, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: largest, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: largest, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: narrow, deep slots, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: narrow, deep slots, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: narrow, deep slots, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: smallest, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: smallest, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL C.C: smallest, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: default, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: default, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: default, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: gap thinner than sheet, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: gap thinner than sheet, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: gap thinner than sheet, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: largest, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: largest, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: largest, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: narrow, deep slots, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: narrow, deep slots, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: narrow, deep slots, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: smallest, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: smallest, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL L.L: smallest, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: default, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: default, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: default, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: gap thinner than sheet, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: gap thinner than sheet, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: gap thinner than sheet, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: largest, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: largest, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: largest, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: narrow, deep slots, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: narrow, deep slots, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: narrow, deep slots, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: smallest, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: smallest, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL Lfull.Lfull: smallest, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: default, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: default, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: default, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: gap thinner than sheet, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: gap thinner than sheet, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: gap thinner than sheet, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: largest, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: largest, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: largest, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: narrow, deep slots, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: narrow, deep slots, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: narrow, deep slots, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: smallest, 1 sheet",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: smallest, 2 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"STL frame.frame: smallest, 7 sheets",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 15-bit, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 15-bit, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 15-bit, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 15-bit, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit grey + alpha, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit grey + alpha, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit grey + alpha, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit grey + alpha, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit with 1-bit alpha, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit with 1-bit alpha, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit with 1-bit alpha, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit with 1-bit alpha, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,test.TGA 16-bit with every alpha bit clear is treated as opaque,0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit without alpha, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit without alpha, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit without alpha, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 16-bit without alpha, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 24-bit, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 24-bit, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 24-bit, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 24-bit, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 32-bit with alpha, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 32-bit with alpha, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 32-bit with alpha, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 32-bit with alpha, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,test.TGA 32-bit with an all-zero alpha channel is treated as opaque,0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 8-bit grey, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 8-bit grey, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 8-bit grey, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA 8-bit grey, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 15-bit, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 15-bit, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 15-bit, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 15-bit, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 16-bit grey + alpha, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 16-bit grey + alpha, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 16-bit grey + alpha, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 16-bit grey + alpha, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 16-bit with 1-bit alpha, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 16-bit with 1-bit alpha, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 16-bit with 1-bit alpha, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 16-bit with 1-bit alpha, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 24-bit, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 24-bit, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 24-bit, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 24-bit, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 32-bit with alpha, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 32-bit with alpha, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 32-bit with alpha, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 32-bit with alpha, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 8-bit grey, bottom-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 8-bit grey, bottom-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 8-bit grey, top-left origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE 8-bit grey, top-right origin",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.TGA RLE output is actually compressed, with packets crossing scanlines",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,test.TGA rejects files it cannot read,0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,test.TGA skips the image ID and colour map fields,0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,test.crc32 matches the standard check value,0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,"test.slots are thickness plus clearance, and ribs fill the gaps between them",0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,test.standoffs and none have no printable parts,0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,test.zip records match the central directory,0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
+6,2026-12-04T02:19:49Z,51229a73fba3101f2f1a445acf14311fba898edb,push,,test.zipBlob output opens with a standard unzip tool,0,passed,tree:a27f885f68fc48e04ddf12f2414f7009bbb85825
