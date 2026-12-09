@@ -1,0 +1,130 @@
+{
+ "base_sha": null,
+ "commit_message": "Say so when nothing arrives from Diorama Slicer, instead of staying blank",
+ "environment": "browser",
+ "event": "schedule",
+ "files": [],
+ "merged_pr": null,
+ "pr_head_ref": null,
+ "pr_head_sha": null,
+ "pr_number": null,
+ "ref": "refs/heads/main",
+ "repository": "Shirojoufu/diorama-viewer",
+ "run_attempt": 1,
+ "run_id": "48375773951",
+ "schema": 1,
+ "sha": "c154d42269deb136dba632a8c2db1fcc479f69f2",
+ "tests": {
+  "smoke.spec.mjs.\"Sample stack\" restores the whale after the layers are changed": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 21.933,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.adds a layer from each supported image format": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 28.759,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.downloads the STL zip as a normal browser download": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 4.755,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.each sample WebP decodes at 750 \u00d7 1000, with alpha on every layer but the sky": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 27.398,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 6.338,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 12.864,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.reports files it cannot open and keeps the rest": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 17.551,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.with Claude's downloads API \u203a saves the STL zip through it instead of a browser download": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 11.242,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.with Claude's downloads API \u203a says so when the person declines the save": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 12.083,
+   "fingerprint": "tree:a4085eb431aef2a7e0a5830d496e05ffe201379c",
+   "fingerprint_kind": "tree"
+  }
+ },
+ "timestamp": "2026-12-09T18:49:30Z",
+ "tree": "a4085eb431aef2a7e0a5830d496e05ffe201379c",
+ "workflow": "Flaky hunt"
+}
