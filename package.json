@@ -15,7 +15,7 @@
     "capture": "node scripts/capture.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.0",
     "gifenc": "1.0.3"
   }
 }
