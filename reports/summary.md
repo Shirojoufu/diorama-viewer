@@ -1,12 +1,12 @@
 # Flaky test report
 
-**Runs analysed:** 13 (13 on main, 0 from pull requests) · **Tests tracked:** 131 · **Flaky:** 0 (🔴 0 critical, 🟠 0 high, 🟡 0 medium, ⚪ 0 low) · **Consistently failing:** 0 · **Fixed flakes:** 0
+**Runs analysed:** 14 (14 on main, 0 from pull requests) · **Tests tracked:** 131 · **Flaky:** 0 (🔴 0 critical, 🟠 0 high, 🟡 0 medium, ⚪ 0 low) · **Consistently failing:** 0 · **Fixed flakes:** 0
 
 ## This run
 
 main (merge of #2) · commit `5c971b0` · Bump @playwright/test from 1.65.1 to 1.66.0 (#2)
 
-All 122 tests passed.
+All 9 tests passed.
 
 ## Flaky tests
 
@@ -16,18 +16,18 @@ No flaky tests detected: no test has both passed and failed on the same code.
 
 ```mermaid
 xychart-beta
-    title "First-attempt pass rate (%), last 13 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    title "First-attempt pass rate (%), last 14 runs"
+    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
     y-axis "Pass rate" 0 --> 100
-    line [100.0, 55.56, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
+    line [100.0, 55.56, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
 ```
 
 ```mermaid
 xychart-beta
-    title "Flaky failures per run, last 13 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    title "Flaky failures per run, last 14 runs"
+    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
     y-axis "Flaky failures" 0 --> 1
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 ```
 
 <details><summary>Run key</summary>
@@ -47,6 +47,7 @@ xychart-beta
 | 11 | `c154d42` | main (schedule) | 2026-12-09 |
 | 12 | `c154d42` | main (schedule) | 2026-12-16 |
 | 13 | `5c971b0` | main (merge of #2) | 2026-12-20 |
+| 14 | `5c971b0` | main (merge of #2) | 2026-12-20 |
 
 </details>
 

@@ -12,3 +12,4 @@ index,sha,timestamp,event,ref,pr_number,merged_pr,run_id,run_attempt,environment
 10,c154d42269deb136dba632a8c2db1fcc479f69f2,2026-12-09T18:49:30Z,schedule,refs/heads/main,,,48375773951,1,browser,True,9,9,0,0,0,0,100.0,,
 11,c154d42269deb136dba632a8c2db1fcc479f69f2,2026-12-16T15:53:27Z,schedule,refs/heads/main,,,49836349955,1,browser,True,9,9,0,0,0,0,100.0,,
 12,5c971b03195a80060d5de58ce73ec0a0b025e893,2026-12-20T12:02:07Z,push,refs/heads/main,,2,50622101975,1,unit,True,122,122,0,0,0,0,100.0,,
+13,5c971b03195a80060d5de58ce73ec0a0b025e893,2026-12-20T12:02:12Z,push,refs/heads/main,,2,50622101975,1,browser,True,9,9,0,0,0,0,100.0,,
