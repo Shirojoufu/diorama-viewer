@@ -1,0 +1,1070 @@
+{
+ "base_sha": "5c971b03195a80060d5de58ce73ec0a0b025e893",
+ "commit_message": "Merge 437b4ce2b476120ab0eeb961a8d9d79f6eb62f33 into 5c971b03195a80060d5de58ce73ec0a0b025e893",
+ "environment": null,
+ "event": "pull_request",
+ "files": [],
+ "merged_pr": null,
+ "pr_head_ref": "flaky-tests-0.2-dora-1.1",
+ "pr_head_sha": "437b4ce2b476120ab0eeb961a8d9d79f6eb62f33",
+ "pr_number": 3,
+ "ref": "refs/pull/3/merge",
+ "repository": "Shirojoufu/diorama-viewer",
+ "run_attempt": 1,
+ "run_id": "50625610706",
+ "schema": 1,
+ "sha": "bbe2fef9190a13856e3502cf3d4ef3819db9a06a",
+ "tests": {
+  "STL C.C: default, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0024,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: default, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0035,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: default, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0068,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: gap thinner than sheet, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0021,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: gap thinner than sheet, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0044,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: gap thinner than sheet, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0114,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: largest, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0015,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: largest, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0024,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: largest, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0093,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: narrow, deep slots, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0023,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: narrow, deep slots, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0036,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: narrow, deep slots, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0092,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: smallest, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0015,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: smallest, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0026,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL C.C: smallest, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0068,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: default, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0089,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: default, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0123,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: default, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0235,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: gap thinner than sheet, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0032,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: gap thinner than sheet, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0035,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: gap thinner than sheet, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0104,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: largest, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0032,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: largest, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0023,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: largest, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0068,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: narrow, deep slots, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0016,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: narrow, deep slots, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0016,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: narrow, deep slots, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0093,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: smallest, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0041,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: smallest, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0084,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL L.L: smallest, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0071,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: default, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0028,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: default, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0052,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: default, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0116,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: gap thinner than sheet, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0021,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: gap thinner than sheet, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0025,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: gap thinner than sheet, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0063,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: largest, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0012,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: largest, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0017,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: largest, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0053,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: narrow, deep slots, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0011,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: narrow, deep slots, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0021,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: narrow, deep slots, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0072,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: smallest, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0012,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: smallest, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0028,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL Lfull.Lfull: smallest, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0054,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: default, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0147,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: default, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0156,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: default, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0239,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: gap thinner than sheet, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0088,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: gap thinner than sheet, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0104,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: gap thinner than sheet, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0192,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: largest, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.018,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: largest, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0122,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: largest, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0234,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: narrow, deep slots, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0102,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: narrow, deep slots, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.012,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: narrow, deep slots, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0201,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: smallest, 1 sheet": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0099,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: smallest, 2 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0117,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "STL frame.frame: smallest, 7 sheets": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0356,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.\"Sample stack\" restores the whale after the layers are changed": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 10.427,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.adds a layer from each supported image format": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 11.463,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.downloads the STL zip as a normal browser download": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 3.2,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.each sample WebP decodes at 750 \u00d7 1000, with alpha on every layer but the sky": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 14.777,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 3.447,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 6.127,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.reports files it cannot open and keeps the rest": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 14.298,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.with Claude's downloads API \u203a saves the STL zip through it instead of a browser download": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 7.118,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.with Claude's downloads API \u203a says so when the person declines the save": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 5.619,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 15-bit, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 15-bit, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 15-bit, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 15-bit, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit grey + alpha, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit grey + alpha, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit grey + alpha, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit grey + alpha, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit with 1-bit alpha, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0006,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit with 1-bit alpha, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit with 1-bit alpha, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit with 1-bit alpha, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit with every alpha bit clear is treated as opaque": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0014,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit without alpha, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit without alpha, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit without alpha, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0006,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 16-bit without alpha, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 24-bit, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0061,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 24-bit, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0005,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 24-bit, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0005,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 24-bit, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 32-bit with alpha, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0004,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 32-bit with alpha, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0004,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 32-bit with alpha, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0008,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 32-bit with alpha, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 32-bit with an all-zero alpha channel is treated as opaque": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 8-bit grey, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 8-bit grey, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 8-bit grey, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA 8-bit grey, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 15-bit, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 15-bit, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 15-bit, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 15-bit, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0008,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 16-bit grey + alpha, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 16-bit grey + alpha, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0009,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 16-bit grey + alpha, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 16-bit grey + alpha, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 16-bit with 1-bit alpha, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 16-bit with 1-bit alpha, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0014,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 16-bit with 1-bit alpha, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 16-bit with 1-bit alpha, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 24-bit, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0005,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 24-bit, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 24-bit, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 24-bit, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 32-bit with alpha, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0011,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 32-bit with alpha, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 32-bit with alpha, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 32-bit with alpha, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 8-bit grey, bottom-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 8-bit grey, bottom-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 8-bit grey, top-left origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE 8-bit grey, top-right origin": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA RLE output is actually compressed, with packets crossing scanlines": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0003,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA rejects files it cannot read": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0008,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.TGA skips the image ID and colour map fields": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.crc32 matches the standard check value": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0009,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.slots are thickness plus clearance, and ribs fill the gaps between them": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0002,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.standoffs and none have no printable parts": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0001,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.zip records match the central directory": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0097,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  },
+  "test.zipBlob output opens with a standard unzip tool": {
+   "attempts": [
+    "passed"
+   ],
+   "duration": 0.0716,
+   "fingerprint": "tree:7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+   "fingerprint_kind": "tree"
+  }
+ },
+ "timestamp": "2026-12-20T12:34:49Z",
+ "tree": "7bd7c4c004f5e7a645b9f000e01dbc3b5b03b731",
+ "workflow": "CI"
+}
