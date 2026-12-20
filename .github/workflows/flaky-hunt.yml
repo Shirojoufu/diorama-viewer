@@ -83,11 +83,10 @@ jobs:
           name: flaky-hunt-results-${{ github.run_attempt }}
           path: .flaky
 
-      - uses: Shirojoufu/Flaky-Tests@ec75748fc1a393599e37fe60872e412d57e89ae8 # v0.1.0
+      - uses: Shirojoufu/Flaky-Tests@c73969ab3e7ed98b315f6dafd63768e683f7898c # v0.2.0
         with:
           junit: .flaky/junit/browser.xml
           retry-junit: .flaky/junit/browser-retry-*.xml
-          environment: browser
 
       # Same convention as CI: flaky tests are warnings, a test that never passes is an error.
       - name: Fail if every run failed

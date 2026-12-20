@@ -19,6 +19,7 @@ on:
 permissions:
   contents: read
   deployments: read
+  issues: read
   pull-requests: read
 
 jobs:
@@ -27,7 +28,8 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'push'
     runs-on: ubuntu-24.04
     steps:
-      - uses: Shirojoufu/DORA-Metrics@1cb0882b754ae5ba03d653dc3a6579f35373fc93 # v1.0.1
+      - uses: Shirojoufu/DORA-Metrics@4f9a6bee00693bbda841e7e029d4f70c7c546c8a # v1.1.0
         with:
           environment: github-pages
+          incident-label: incident
           days: ${{ inputs.days || '90' }}
