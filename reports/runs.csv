@@ -15,3 +15,5 @@ index,sha,timestamp,event,ref,pr_number,merged_pr,run_id,run_attempt,environment
 13,5c971b03195a80060d5de58ce73ec0a0b025e893,2026-12-20T12:02:12Z,push,refs/heads/main,,2,50622101975,1,browser,True,9,9,0,0,0,0,100.0,,
 14,bbe2fef9190a13856e3502cf3d4ef3819db9a06a,2026-12-20T12:34:49Z,pull_request,refs/pull/3/merge,3,,50625610706,1,,False,131,131,0,0,0,0,100.0,,
 15,102eb868ecc4fce676b697df6fef7d115f7aa502,2026-12-20T12:39:50Z,push,refs/heads/main,,3,50626061663,1,,True,131,131,0,0,0,0,100.0,,
+16,0ed1c31480e0eed79c66666494e4cc40a8c34f77,2026-12-20T13:03:02Z,pull_request,refs/pull/4/merge,4,,50628244486,1,,False,131,131,0,0,0,0,100.0,,
+17,dd21a613fbf9f68689241b428b7f47c279446001,2026-12-20T13:07:12Z,push,refs/heads/main,,4,50628803859,1,,True,131,131,0,0,0,0,100.0,,

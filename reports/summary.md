@@ -1,10 +1,10 @@
 # Flaky test report
 
-**Runs analysed:** 16 (15 on main, 1 from pull requests) · **Tests tracked:** 262 · **Flaky:** 0 (🔴 0 critical, 🟠 0 high, 🟡 0 medium, ⚪ 0 low) · **Consistently failing:** 0 · **Fixed flakes:** 0
+**Runs analysed:** 18 (16 on main, 2 from pull requests) · **Tests tracked:** 262 · **Flaky:** 0 (🔴 0 critical, 🟠 0 high, 🟡 0 medium, ⚪ 0 low) · **Consistently failing:** 0 · **Fixed flakes:** 0
 
 ## This run
 
-main (merge of #3) · commit `102eb86` · Use Flaky-Tests v0.2.0 and DORA-Metrics v1.1.0 (#3)
+main (merge of #4) · commit `dd21a61` · Count visits with GoatCounter (#4)
 
 All 131 tests passed.
 
@@ -16,18 +16,18 @@ No flaky tests detected: no test has both passed and failed on the same code.
 
 ```mermaid
 xychart-beta
-    title "First-attempt pass rate (%), last 16 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    title "First-attempt pass rate (%), last 18 runs"
+    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
     y-axis "Pass rate" 0 --> 100
-    line [100.0, 55.56, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
+    line [100.0, 55.56, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
 ```
 
 ```mermaid
 xychart-beta
-    title "Flaky failures per run, last 16 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    title "Flaky failures per run, last 18 runs"
+    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
     y-axis "Flaky failures" 0 --> 1
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 ```
 
 <details><summary>Run key</summary>
@@ -50,6 +50,8 @@ xychart-beta
 | 14 | `5c971b0` | main (merge of #2) | 2026-12-20 |
 | 15 | `bbe2fef` | PR #3 | 2026-12-20 |
 | 16 | `102eb86` | main (merge of #3) | 2026-12-20 |
+| 17 | `0ed1c31` | PR #4 | 2026-12-20 |
+| 18 | `dd21a61` | main (merge of #4) | 2026-12-20 |
 
 </details>
 
