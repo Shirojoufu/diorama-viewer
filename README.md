@@ -89,20 +89,20 @@ Both runners write JUnit XML to `reports/junit/`. The Playwright HTML report goe
 
 ### Flaky test detection: [Flaky-Tests](https://github.com/Shirojoufu/Flaky-Tests)
 
-The CI's *Flaky test detection* job passes each suite's JUnit XML, including retries, to the Flaky-Tests action, pinned to v0.1.0 by commit. The action keeps every run's results on the `flaky-data` branch. It flags tests that both passed and failed on identical code, rates how severe each flake is, and reports tests that fail every time separately as real failures. Its report goes into the job summary, with `::warning` annotations on flaky failures, and its data is uploaded as a `flaky-report-*` artifact. The latest data from `main` is also kept in `reports/` on the `flaky-data` branch.
+The CI's *Flaky test detection* job passes both suites' JUnit XML, including retries, to the Flaky-Tests action, pinned to v0.2.0 by commit. The action keeps every run's results on the `flaky-data` branch. It flags tests that both passed and failed on identical code, rates how severe each flake is, and reports tests that fail every time separately as real failures. Its report goes into the job summary, with `::warning` annotations on flaky failures, and its data is uploaded as a `flaky-report-*` artifact. The latest data from `main` is also kept in `reports/` on the `flaky-data` branch.
 
-This is JavaScript, and the detector's per-test fingerprints need coverage.py data, so each test is fingerprinted by the whole commit tree. Evidence of flakiness therefore comes from retries and repeated runs on the same commit. [Flaky hunt](.github/workflows/flaky-hunt.yml) runs the browser suite five times every Wednesday (or as often as you ask, from the Actions tab) to give it that evidence.
+This is JavaScript, and the detector's per-test fingerprints need coverage.py data or a list of the files each test ran, which this repo doesn't produce yet, so each test is fingerprinted by the whole commit tree. Evidence of flakiness therefore comes from retries and repeated runs on the same commit. [Flaky hunt](.github/workflows/flaky-hunt.yml) runs the browser suite five times every Wednesday (or as often as you ask, from the Actions tab) to give it that evidence.
 
 ### Delivery metrics: [DORA-Metrics](https://github.com/Shirojoufu/DORA-Metrics)
 
-[DORA report](.github/workflows/dora-report.yml) runs the DORA-Metrics action (pinned to v1.0.1 by commit) against this repo's `github-pages` deployments. It runs after every CI run on `main` and every Monday, and writes the four metrics to the job summary:
+[DORA report](.github/workflows/dora-report.yml) runs the DORA-Metrics action (pinned to v1.1.0 by commit) against this repo's `github-pages` deployments. It runs after every CI run on `main` and every Monday, and writes the four metrics to the job summary:
 
 - **Deployment frequency**: successful Pages deployments per week
 - **Lead time for changes**: from a merged pull request's first commit to the deployment that shipped it. Changes pushed straight to `main` have no pull request and aren't counted, so this needs PRs.
 - **Change failure rate**: failed deployments as a share of all finished deployments
 - **Recovery time**: from a failed deployment to the next successful one
 
-DORA-Metrics counts failed deployments only. It doesn't read incident issues, so a deploy that succeeded but broke the page isn't counted as a failure.
+A deploy can succeed and still break the page. To count one as a failure, open an issue with the `incident` label and close it once the page is fixed: the last successful deploy before it then counts as failed, and the time from opening to closing counts as recovery time.
 
 ## Licence
 

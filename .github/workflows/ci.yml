@@ -145,23 +145,17 @@ jobs:
           path: .flaky/browser
 
       # No coverage input: this is JavaScript, and the detector reads coverage.py JSON.
-      # Each test is then fingerprinted by the whole commit tree. The two suites are
-      # recorded as separate environments because the action runs twice per workflow run.
-      - name: Detect flaky unit tests
-        if: needs.unit.outputs.tested == 'true'
-        uses: Shirojoufu/Flaky-Tests@ec75748fc1a393599e37fe60872e412d57e89ae8 # v0.1.0
+      # Each test is then fingerprinted by the whole commit tree. A suite that didn't get
+      # as far as running is missing here, which the detector reports as a warning.
+      - name: Detect flaky tests
+        uses: Shirojoufu/Flaky-Tests@c73969ab3e7ed98b315f6dafd63768e683f7898c # v0.2.0
         with:
-          junit: .flaky/unit/unit.xml
-          retry-junit: .flaky/unit/unit-retry-*.xml
-          environment: unit
-
-      - name: Detect flaky browser tests
-        if: needs.browser.outputs.tested == 'true'
-        uses: Shirojoufu/Flaky-Tests@ec75748fc1a393599e37fe60872e412d57e89ae8 # v0.1.0
-        with:
-          junit: .flaky/browser/browser.xml
-          retry-junit: .flaky/browser/browser-retry-*.xml
-          environment: browser
+          junit: |
+            .flaky/unit/unit.xml
+            .flaky/browser/browser.xml
+          retry-junit: |
+            .flaky/unit/unit-retry-*.xml
+            .flaky/browser/browser-retry-*.xml
 
   deploy:
     name: Deploy to GitHub Pages
