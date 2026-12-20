@@ -60,6 +60,10 @@ Every mount is described as a list of rectangular blocks in millimetres: base pl
 
 [three.js](https://threejs.org) r147 and its OrbitControls and RoomEnvironment add-ons are vendored in [vendor/three/](vendor/three/), unmodified from the `three@0.147.0` npm package, with three.js's MIT [LICENSE](vendor/three/LICENSE). The page needs no CDN. The Inter Tight font still loads from Google Fonts; offline, the page falls back to the system font.
 
+## Visit counts
+
+The published site counts visits with [GoatCounter](https://www.goatcounter.com), which doesn't use cookies. Its script is vendored in [vendor/goatcounter/](vendor/goatcounter/count.js) (`count.v5.js`, unmodified, ISC licence), so no outside code runs on the page. It records the page, the referring page, the browser, the screen size and an approximate location, and never anything about your images. Copies opened from disk or a local server aren't counted. If you host your own copy, remove the script tag or put in your own GoatCounter address.
+
 ## Development
 
 Requires Node.js 22 or later.
