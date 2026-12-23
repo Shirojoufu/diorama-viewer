@@ -1,0 +1,130 @@
+{
+ "base_sha": null,
+ "commit_message": "Count visits with GoatCounter (#4)",
+ "environment": null,
+ "event": "schedule",
+ "files": [],
+ "merged_pr": 4,
+ "pr_head_ref": null,
+ "pr_head_sha": null,
+ "pr_number": null,
+ "ref": "refs/heads/main",
+ "repository": "Shirojoufu/diorama-viewer",
+ "run_attempt": 1,
+ "run_id": "51326137830",
+ "schema": 1,
+ "sha": "dd21a613fbf9f68689241b428b7f47c279446001",
+ "tests": {
+  "smoke.spec.mjs.\"Sample stack\" restores the whale after the layers are changed": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 12.373,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.adds a layer from each supported image format": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 15.535,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.downloads the STL zip as a normal browser download": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 4.11,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.each sample WebP decodes at 750 \u00d7 1000, with alpha on every layer but the sky": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 14.357,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.opened from file://, it falls back to the drawn stack without errors": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 4.443,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.opens on the Paper Whale stack, from the Pages sub-path, with vendored three.js and no console errors": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 8.949,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.reports files it cannot open and keeps the rest": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 16.013,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.with Claude's downloads API \u203a saves the STL zip through it instead of a browser download": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 7.884,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  },
+  "smoke.spec.mjs.with Claude's downloads API \u203a says so when the person declines the save": {
+   "attempts": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+   ],
+   "duration": 6.644,
+   "fingerprint": "tree:71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+   "fingerprint_kind": "tree"
+  }
+ },
+ "timestamp": "2026-12-23T12:05:31Z",
+ "tree": "71a6bdcabf09594b30202b8ffbc0f747f7c8436c",
+ "workflow": "Flaky hunt"
+}
